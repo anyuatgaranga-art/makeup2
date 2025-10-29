@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANYUAT'S MAKEUP</title>
+<link rel="stylesheet" href="faq.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav-container">
+    <div class="logo">ANYUAT’S MAKEUP</div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="FAQ.html">Home</a></li>
+        <li><a href="About us.html">About Us</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="Contact us.html">Contact</a></li>
+        <li><a class="active" href="FAQ.html">FAQ</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="faq-hero">
+  <div class="container">
+    <h1>Frequently Asked Questions</h1>
+    <p>Everything you need to know about ANYUAT’S MAKEUP </p>
+  </div>
+</section>
+
+<main class="faq-section container">
+  
+  <div class="faq-item">
+    <h3 class="faq-question">Are your makeup products cruelty-free? <span>+</span></h3>
+    <p class="faq-answer">Absolutely! We are a 100% cruelty-free brand — no animal testing at any stage of production.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-question">Do your products contain harmful ingredients? <span>+</span></h3>
+    <p class="faq-answer">Not at all! We avoid parabens, sulfates, and harsh chemicals. Only skin-loving formulas here.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-question">How do I choose the right foundation shade? <span>+</span></h3>
+    <p class="faq-answer">Use our Shade Match Guide or ask our beauty experts — plus we offer samples before purchase!</p>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-question">What is your return policy? <span>+</span></h3>
+    <p class="faq-answer">Returns accepted within 30 days if unopened or gently used. Just provide your order number <img src="Images/OIP (25).webp" width="700px" height="600px"></p>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-question">Do you ship internationally? <span>+</span></h3>
+    <p class="faq-answer">Yes  we ship worldwide  Delivery time depends on your country.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3 class="faq-question">How can I contact customer service? <span>+</span></h3>
+    <p class="faq-answer">Email us at <strong>support@anyuatsmakeup.com</strong>  we respond Mon–Fri, 9AM–6PM.</p>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2025 ANYUAT’S MAKEUP  All Rights Reserved</p>
+</footer>
+
+<script>
+  const questions = document.querySelectorAll('.faq-question');
+  questions.forEach(q => {
+    q.addEventListener('click', () => {
+      q.classList.toggle('active');
+      const answer = q.nextElementSibling;
+      const icon = q.querySelector('span');
+
+      if(answer.style.maxHeight) {
+        answer.style.maxHeight null;
+        icon.textContent ;
+      } else {
+        answer.style.maxHeight = answer.scrollHeight + "px";
+        icon.textContent ;
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
